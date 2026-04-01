@@ -1,0 +1,32 @@
+{
+  "name": "s06-compact",
+  "version": "1.0.0",
+  "description": "Compact - Three-Layer Compression Strategy",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
+</parameter>
+</invoke>
+</function_results>
+
+现在创建 TypeScript 配置文件：
+
+<function_results>
+<invoke name="Write">
+<parameter name="file_path": "/home/delta/Desktop/projects/ai-projects/learn-claude-code/s06-compact/tsconfig.json", "content":
